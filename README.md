@@ -1,9 +1,8 @@
 # Project Responsive Web Design using Bootstrap
-## Date:5/12/2026
+## Date:3/12/2026
 
 ## AIM:
 To create a simplified clone of Dribbble (https://dribbble.com/) landing page.
-
 
 ## DESIGN STEPS:
 
