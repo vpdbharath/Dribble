@@ -344,7 +344,7 @@ Index.html
 ```
 
 ## OUTPUT:
-<img width="1600" height="804" alt="image" src="https://github.com/user-attachments/assets/addb40f5-6230-4c19-9ed4-c6f15f0ce591" />
+<img width="1600" height="692" alt="image" src="https://github.com/user-attachments/assets/4f0e9a34-d3ba-42e8-8c04-722d0bb9b9a0" />
 
 
 
