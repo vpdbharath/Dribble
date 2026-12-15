@@ -344,6 +344,7 @@ Index.html
 
 ## OUTPUT:
 <img width="1600" height="692" alt="image" src="https://github.com/user-attachments/assets/4f0e9a34-d3ba-42e8-8c04-722d0bb9b9a0" />
+<img width="1600" height="495" alt="image" src="https://github.com/user-attachments/assets/5cbc69ba-7856-44ac-a18d-cc9411c3d0de" />
 
 
 
